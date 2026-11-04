@@ -37,14 +37,6 @@
 
 <br/>
 
-## 💜 Um recado rápido
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Marcela-Almeida-MA/Marcela-Almeida-MA/main/astronauta.gif" width="220" />
-
-<br/><br/>
-
 **Cada linha de código é um passo mais perto do próximo objetivo.**
 <br/>
 Obrigada por passar por aqui — fico feliz em compartilhar essa jornada! 💜
