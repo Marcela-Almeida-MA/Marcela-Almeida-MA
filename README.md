@@ -94,3 +94,9 @@ Ecossistema de tecnologia e inovação, organizado em três pilares:
 <a href="https://www.linkedin.com/in/marcela-almeida-65b40736b/"><img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:8B5CF6,100:EC4899&height=90&section=footer" width="100%" alt="" />
+
+
+
+## 🐍 Minhas contribuições
+
+![Snake animation](https://raw.githubusercontent.com/Marcela-Almeida-MA/Marcela-Almeida-MA/output/github-contribution-grid-snake.svg)
