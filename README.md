@@ -77,7 +77,7 @@ Sou fundadora da **MADIMS**, um ecossistema de tecnologia e inovação onde dese
 <p>Iniciativa de desenvolvimento de soluções empresariais sob medida, considerando necessidades de gestão, vendas, estoque, clientes e financeiro.</p>
 <img src="https://img.shields.io/badge/status-levantamento_de_requisitos_e_modelagem-EC4899?style=flat-square" alt="Levantamento de requisitos e modelagem" />
 </td>
-</tr>
+</tr> 
 </table>
 
 ## Sobre a MADIMS
