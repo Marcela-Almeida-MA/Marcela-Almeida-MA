@@ -1,121 +1,96 @@
 <div align="center">
 
-# Olá! 👋 Eu sou a Marcela Almeida
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:8B5CF6,100:EC4899&height=150&section=header&text=Marcela%20Almeida&fontColor=ffffff&fontSize=44&fontAlignY=42" width="100%" alt="Marcela Almeida" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=20&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=Estudante+de+Engenharia+de+Software+%F0%9F%8E%93;Apaixonada+por+Tecnologia+e+IA+%F0%9F%92%9C;Construindo+solu%C3%A7%C3%B5es+que+fazem+a+diferen%C3%A7a+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=A78BFA&center=true&vCenter=true&width=560&lines=Junior+Software+Developer;Full+Stack;AI+%26+Automation" alt="Junior Software Developer | Full Stack | AI & Automation" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/marcela-almeida-65b40736b/">
-  <img src="https://img.shields.io/badge/LinkedIn-6A5ACD?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/Marcela-Almeida-MA">
-  <img src="https://img.shields.io/badge/GitHub-C77DFF?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+![Fundadora](https://img.shields.io/badge/Fundadora-MADIMS-8B5CF6?style=for-the-badge)
+![Foco](https://img.shields.io/badge/Foco-Sistemas_%C2%B7_IA_%C2%B7_Automa%C3%A7%C3%A3o-3B82F6?style=for-the-badge)
+![Local](https://img.shields.io/badge/Uberl%C3%A2ndia-MG-EC4899?style=for-the-badge)
 
 </div>
 
-<br/>
+Investigo problemas, projeto soluções e construo meus próprios produtos de tecnologia. Atuo com **desenvolvimento web**, **sistemas empresariais**, **arquitetura de software**, **inteligência artificial** e **automação de processos**.
 
-## 💜 Sobre mim
+Sou fundadora da **MADIMS**, um ecossistema de tecnologia e inovação onde desenvolvo sistemas, aplicações e agentes de IA.
 
-```
-🎓  Estudante de Engenharia de Software e Análise e Desenvolvimento de Sistemas
-💻  Desenvolvedora em formação, apaixonada por tecnologia e Inteligência Artificial
-🚀  Construindo projetos de portfólio em Front-end, aplicações web e soluções para negócios
-```
+## Tecnologias
 
-<br/>
+| | |
+|---|---|
+| **Linguagens** | <img src="https://skillicons.dev/icons?i=ts,js,py,cs,java,c&theme=dark" alt="TypeScript, JavaScript, Python, C#, Java, C" /> |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite&theme=dark" alt="HTML, CSS, React, Next.js, Vite" /> |
+| **Back-end** | <img src="https://skillicons.dev/icons?i=nodejs,dotnet&theme=dark" alt="Node.js, .NET" /> ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-8B5CF6?style=flat-square) |
+| **Banco de dados** | <img src="https://skillicons.dev/icons?i=postgres,prisma&theme=dark" alt="PostgreSQL, Prisma" /> ![EF Core](https://img.shields.io/badge/EF_Core-8B5CF6?style=flat-square) |
+| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" /> |
+| **IA e automação** | ![APIs de IA](https://img.shields.io/badge/APIs_de_IA-EC4899?style=flat-square) ![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-EC4899?style=flat-square) ![Automação](https://img.shields.io/badge/Automa%C3%A7%C3%A3o_de_processos-EC4899?style=flat-square) |
 
-##  Painel Tecnológico
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,vite,nodejs,python,c,java,postgresql,git,github,vscode&theme=dark&perline=7" />
-
-</div>
-
-<br/>
-
-**Cada linha de código é um passo mais perto do próximo objetivo.**
-<br/>
-Obrigada por passar por aqui — fico feliz em compartilhar essa jornada! 💜
-
-</div>
-
-<br/>
-
-## Atualmente estudando
-
-<table align="center">
-<tr>
-<td>🎓 Engenharia de Software</td>
-<td>🖥️ Análise e Desenvolvimento de Sistemas</td>
-<td>⚛️ React</td>
-</tr>
-<tr>
-<td>📜 JavaScript</td>
-<td>🏗️ Arquitetura de Software</td>
-<td>🗄️ Banco de Dados</td>
-</tr>
-<tr>
-<td>🔗 APIs REST</td>
-<td>🐙 Git e GitHub</td>
-<td>🤖 Inteligência Artificial</td>
-</tr>
-</table>
-
-<br/>
-
-##  Projetos em destaque
+## Projetos em destaque
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-### ✂️ Schnitt Hub
-Sistema de gestão para barbearias desenvolvido com React.
-
+<td width="50%" valign="top">
+<h3>🤖 MADIMS Dev Agent</h3>
+<p>Agente de IA para engenharia de software, com arquitetura modular, ferramentas controladas, gerenciamento de permissões e execução supervisionada.</p>
+<img src="https://img.shields.io/badge/TypeScript-3B82F6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Node.js-3B82F6?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/APIs_de_IA-3B82F6?style=flat-square" alt="APIs de IA" /><br/><br/>
+<img src="https://img.shields.io/badge/status-em_desenvolvimento-8B5CF6?style=flat-square" alt="Em desenvolvimento" />
 </td>
-<td width="33%" valign="top">
-
-### 🍽️ NutriBuddy Chef
-App com IA para sugerir receitas, analisar compras e acompanhar hábitos alimentares.
-
+<td width="50%" valign="top">
+<h3>📈 MADIMS SALES</h3>
+<p>Sistema de gestão comercial e prospecção empresarial, com gerenciamento de leads, empresas, representantes e etapas comerciais.</p>
+<img src="https://img.shields.io/badge/Next.js-3B82F6?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-3B82F6?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-3B82F6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Prisma-3B82F6?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+<img src="https://img.shields.io/badge/PostgreSQL-3B82F6?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /><br/><br/>
+<img src="https://img.shields.io/badge/status-em_desenvolvimento_%C2%B7_produ%C3%A7%C3%A3o_publicada-8B5CF6?style=flat-square" alt="Em desenvolvimento, com ambiente de produção publicado" />
 </td>
-<td width="33%" valign="top">
-
-### 👜 Magnolia Almeida
-E-commerce da loja Magnolia Almeida Bolsas & Acessórios.
-
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🧾 MADIMS Contábil</h3>
+<p>Sistema de gestão contábil voltado à administração de empresas, usuários, responsáveis e controle de acesso por organização.</p>
+<img src="https://img.shields.io/badge/C%23-3B82F6?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+<img src="https://img.shields.io/badge/.NET-3B82F6?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+<img src="https://img.shields.io/badge/ASP.NET_Core-3B82F6?style=flat-square" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/EF_Core-3B82F6?style=flat-square" alt="Entity Framework Core" />
+<img src="https://img.shields.io/badge/PostgreSQL-3B82F6?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /><br/><br/>
+<img src="https://img.shields.io/badge/status-em_desenvolvimento-8B5CF6?style=flat-square" alt="Em desenvolvimento" />
+</td>
+<td width="50%" valign="top">
+<h3>🌐 MADIMS — Site Institucional</h3>
+<p>Plataforma institucional para apresentar a MADIMS, seus serviços, projetos, soluções tecnológicas e canais de contato.</p>
+<img src="https://img.shields.io/badge/Next.js-3B82F6?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-3B82F6?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-3B82F6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/CSS-3B82F6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /><br/><br/>
+<img src="https://img.shields.io/badge/status-em_desenvolvimento-8B5CF6?style=flat-square" alt="Em desenvolvimento" />
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>🛠️ Sistemas Comerciais Personalizados</h3>
+<p>Iniciativa de desenvolvimento de soluções empresariais sob medida, considerando necessidades de gestão, vendas, estoque, clientes e financeiro.</p>
+<img src="https://img.shields.io/badge/status-levantamento_de_requisitos_e_modelagem-EC4899?style=flat-square" alt="Levantamento de requisitos e modelagem" />
 </td>
 </tr>
 </table>
 
-<br/>
+## Sobre a MADIMS
 
-##  Objetivos para 2026
+Ecossistema de tecnologia e inovação, organizado em três pilares:
 
-- 🎯 Desenvolver projetos completos para portfólio
-- ⚛️ Aprimorar conhecimentos em React e JavaScript
-- 🗄️ Estudar Back-end e bancos de dados
-- 🌍 Contribuir com projetos open source
-- 💼 Conquistar uma oportunidade como Desenvolvedora de Software
+- **MADIMS** — marca, estratégia, negócios e relacionamento com clientes.
+- **MADIMS Tech** — sistemas, aplicações, sites, integrações e automações.
+- **MADIMS Agents** — agentes de inteligência artificial especializados.
 
-<br/>
+## Contato
 
-<div align="center">
+<a href="https://github.com/Marcela-Almeida-MA"><img src="https://img.shields.io/badge/GitHub-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/marcela-almeida-65b40736b/"><img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-##  Vamos conversar?
-
-<a href="https://www.linkedin.com/in/marcela-almeida-65b40736b/">
-  <img src="https://img.shields.io/badge/LinkedIn-6A5ACD?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-> *"A tecnologia resolve problemas. Meu objetivo é criar soluções que façam a diferença."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C77DFF,100:6A5ACD&height=100&section=footer" width="100%"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:8B5CF6,100:EC4899&height=90&section=footer" width="100%" alt="" />
