@@ -98,5 +98,18 @@ Ecossistema de tecnologia e inovação, organizado em três pilares:
 
 
 ## 🐍 Minhas contribuições
-
-![Snake animation](https://raw.githubusercontent.com/Marcela-Almeida-MA/Marcela-Almeida-MA/output/github-contribution-grid-snake.svg)
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Marcela-Almeida-MA/Marcela-Almeida-MA/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Marcela-Almeida-MA/Marcela-Almeida-MA/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="Animação das contribuições"
+    src="https://raw.githubusercontent.com/Marcela-Almeida-MA/Marcela-Almeida-MA/output/github-contribution-grid-snake.svg"
+    width="100%"
+  />
+</picture>
